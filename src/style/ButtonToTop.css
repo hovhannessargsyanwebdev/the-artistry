@@ -1,0 +1,27 @@
+.button-to-top {
+  position: fixed;
+  z-index: 10;
+  right: 20px;
+  bottom: 20px;
+  padding: 20px;
+  background-color: transparent ;
+  border: 2px solid rgba(227,179,115,0.5);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all .3s;
+}
+
+.button-to-top:hover {
+  border-color: rgba(227,179,115,1);
+  transform: scale(1.1)
+}
+
+.button-to-top-icon {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  rotate: 270deg;
+  color: #E3B373;
+}

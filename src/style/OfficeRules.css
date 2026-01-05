@@ -1,0 +1,103 @@
+.office-rules-container {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1348px;
+  width: 100%;
+  margin: 189px auto;
+  scroll-margin-top: 60px;
+}
+
+.rules-title {
+  max-width: 355px;
+  width: 100%;
+  color: rgb(0, 0, 0);
+  font-family: Futura PT;
+  font-size: 48px;
+  font-weight: 500;
+  line-height: 62px;
+  text-transform: uppercase;
+  margin-left: 50px;
+}
+
+.szh-accordion {
+  max-width: 789px;
+  width: 100%;
+  margin-right: 50px;
+}
+
+.accordion {
+  display: block;
+  position: relative;
+  color: #000;
+  border-bottom: 1px solid #E3B373;
+  transition: color .3s;
+  font-family: Futura PT;
+  cursor: pointer;
+}
+
+.accordion:last-child { border: none }
+
+.szh-accordion__item-btn:before {
+  position: absolute;
+  content: "\276F";
+  font-size: 18px;
+  right: 30px;
+  top: 20px;
+  transform: rotate(90deg);
+}
+
+.szh-accordion__item-btn:hover {
+  color: #E3B373;
+}
+
+.szh-accordion__item-btn, .accordion-item {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 31px;
+  padding: 16px 0;
+  background-color: transparent;
+  width: 100%;
+  text-align: left;
+  transition: color 0.3s;
+}
+
+.accordion-item { cursor: initial }
+
+.szh-accordion__item-panel { padding: 10px 0 }
+
+.accordion-active-btn { color: #E3B373 }
+
+@media (width <= 992px) {
+  .office-rules-container { margin: 113px auto }
+
+  .rules-title {
+    margin-left: 30px;
+    font-size: 40px;
+    line-height: 51px;
+  }
+  .szh-accordion { margin-right: 30px }
+  .accordion:before { right: 10px }
+
+  .accordion-item {
+    font-size: 16px;
+    line-height: 21px;
+  }
+}
+
+@media (width <= 768px) {
+  .office-rules-container {
+    flex-direction: column;
+    margin: 87px auto;
+  }
+
+  .rules-title {
+    margin: initial;
+    max-width: 100%;
+    padding: 0 15px;
+  }
+
+  .szh-accordion {
+    padding: 30px 15px 0;
+    margin: initial;
+  }
+}

@@ -1,0 +1,110 @@
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1348px;
+  width: 100%;
+  margin: 189px auto 110px;
+  padding: 0 50px;
+  scroll-margin-top: 60px;
+}
+
+.contact-title {
+  font-size: 48px;
+  font-weight: 500;
+  line-height: 62px;
+  text-transform: uppercase;
+  margin-bottom: 120px;
+}
+
+.contact-address {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 31px;
+  margin-bottom: 14px;
+}
+
+.phone-link {
+  display: block;
+  color: rgb(0, 0, 0);
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 51px;
+  margin-bottom: 78px;
+}
+
+.social-link-wrapp { display: flex }
+
+.social-icon-contact {
+  width: 64.99px;
+  height: 36.11px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  padding: 10px;
+  box-sizing: content-box;
+  transition: border-color 0.3s;
+}
+
+.social-icon-contact:hover { border-color: rgba(0,0,0,.3) }
+
+.contact-item-map {
+  height: 528px;
+  width: 789px;
+}
+
+iframe {
+  height: 100%;
+  width: 100%;
+  border: none;
+  -webkit-box-shadow: 0px 0px 15px 0px rgba(0,0,0,0.48);
+  -moz-box-shadow: 0px 0px 15px 0px rgba(0,0,0,0.48);
+  box-shadow: 0px 0px 15px 0px rgba(0,0,0,0.48);
+}
+
+@media (width <= 992px) {
+  .contact-container {
+    padding: 0 30px;
+    margin: 130px auto;
+  }
+  .contact-item-map { height: 450px }
+}
+
+@media (width <= 768px) {
+  .contact-container {
+    flex-direction: column;
+    padding: 0;
+    margin-bottom: 0;
+  }
+
+  .contact-item { min-width: initial }
+
+  .contact-container .contact-item:first-child {
+    padding: 0 15px;
+  }
+
+  .contact-title {
+    text-align: center;
+    margin-bottom: 27px;
+  }
+
+  .contact-address, .phone-link {
+    width: fit-content;
+    margin-left: auto;
+  }
+
+  .phone-link { margin-bottom: 20px }
+
+  .social-link-wrapp {
+    justify-content: end;
+    margin-bottom: 15px;
+  }
+
+  .social-icon-contact { margin-right: initial }
+
+  .contact-item-map { width: initial }
+
+  iframe { box-shadow: none; }
+}
+
+@media (width <= 576px) {
+  .contact-item-map { height: 350px }
+}

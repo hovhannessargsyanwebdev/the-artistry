@@ -1,0 +1,132 @@
+.price-list-wrapp {
+  max-width: 1348px;
+  width: 100%;
+  margin: 189px auto;
+  height: 100%;
+  scroll-margin-top: 60px;
+}
+
+.price-list { margin: 0 50px }
+
+.price-list-item {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #E3B373;
+  color: rgb(0, 0, 0);
+  font-family: Futura PT;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 64px;
+}
+
+.price-list-item:last-child { border: none }
+
+.listKey { width: 68% }
+
+.listValue {
+  width: 30%;
+  text-align: center;
+}
+
+.price-btns-wrapp {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 50px 75px;
+}
+
+
+
+.price-btn, .accordion h3 button  {
+  color: #000;
+  font-family: Futura PT;
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 62px;
+  text-transform: uppercase;
+  background: transparent;
+  border-bottom: 1px solid transparent;
+  transition: all .3s;
+}
+
+.accordion h3 button {
+  font-size: 24px;
+  line-height: 31px;
+}
+
+/* .accordion h3 button:focus { color: red } */
+
+.price-btn:hover {
+  color: #E3B373;
+  border-color: #E3B373;
+}
+
+.accordion h3 .accordion-active-btn, .price-btn-active {
+  color: #E3B373;
+}
+
+.price-btn-active { border-color: #E3B373 }
+
+@media (width <= 1200px) {
+  .price-list-wrapp { margin: 80px auto }
+  .listKey { margin-right: 8px }
+  .listKey , .listValue {
+    width: initial;
+    min-width: 70px;
+  }
+  .price-btn { 
+    font-size: 35px;
+  }
+}
+
+@media (width <= 992px) {
+  .price-btns-wrapp { margin: 0 30px 75px }
+
+  .price-list { margin: 0 30px }
+
+  .accordion h3 button { padding-right: 55px }
+}
+
+@media (width <= 768px) {
+  .price-btns-wrapp {
+    flex-direction: column;
+    align-items: baseline;
+    margin: 0 15px 41px;
+  }
+
+  .price-list { margin: 0 15px}
+
+  .price-btn {
+    position: relative;
+    width: 100%;
+    text-align: left;
+    font-size: 24px;
+    line-height: 31px;
+    border-bottom: 1px solid #E3B373;
+    padding: 9px 0;
+    transition: color .3s;
+  }
+
+  .szh-accordion__item-btn {transition: color .3s;}
+  .price-btn:hover,  .szh-accordion__item-btn:hover {
+    color: #E3B373;
+  }
+
+  .price-btn::before {
+    content: "\276F";
+    /* content: url(./../img/Rectangle_54.png); */
+    display: block;
+    position: absolute;
+    right: 30px;
+    top: 30%;
+    transform: rotate(90deg);
+    color: #000;
+    transition: color .3s;
+  }
+
+
+  .price-list-item {
+    font-size: 16px;
+    line-height: 20px;
+    padding: 12px 0
+  }
+}

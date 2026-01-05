@@ -1,0 +1,113 @@
+.header {
+  background-image:  url('./../img/Rectangle\ 59.svg'), url('/src/img/IMGP1256\ 1.png');
+  background-repeat: no-repeat;
+}
+
+.header-logo-wrapp {
+  max-width: 802px;
+  width: 100%;
+  margin: auto;
+  text-align: center;
+}
+
+.logo {
+  width: 100%;
+  max-height: 229.88px;
+  height: 100%;
+}
+
+.work-time-mobile { display: none }
+ 
+.header-link-down {
+  margin: 55px auto 63px;
+  display: block;
+  width: min-content;
+}
+
+.header-btn { border-radius: 40px }
+
+.header-btn a {
+  display: block;
+  padding: 16px 59px;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 31px;
+  border-radius: 40px;
+  text-transform: uppercase;
+  color: #fff;
+  transition: all 0.3s;
+}
+
+.check-out {
+  background-image: linear-gradient(to left, rgb(218, 169, 119) 0%, rgb(227, 179, 115) 51%, rgb(254, 224, 183) 70%, rgb(254, 229, 197) 90%);
+}
+
+.header-btn:hover a {
+  color: #A8AF9C;
+  background-color: #fff
+}
+
+.check-out:hover a { color: #d69c56 }
+
+@media (width <= 992px) {
+  .header-logo-wrapp {
+    max-width: 650px;
+  }
+
+  .header-btn a {
+    padding: 16px 45px;
+    font-size: 19px;
+  }
+}
+
+@media (width <= 768px) {
+  .header { background-color: initial }
+  
+  .header-btns-wrapp {
+    display: block !important;
+    max-width: 351px;
+    width: 100%;
+    margin: 83px auto !important;
+  }
+
+  .logo {
+    max-width: 331px;
+    width: 100%;
+    margin: 160px auto;
+  }
+
+  .work-time-mobile {
+    display: block;
+    color: #fff;
+  }
+  .work-time-text-md {
+    font-family: Futura PT;
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 41px;    
+    text-transform: uppercase;
+  }
+
+  .work-time-text-sm {
+    font-family: Futura PT;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 31px;    
+  }
+
+  .header-btn { width: 100% }
+  
+  .header-btn a {
+    padding: 12px 0;
+    line-height: 26px;
+    font-size: 20px;
+  }
+
+  .check-out { margin-top: 30px }
+
+  .header-link-down {
+    margin: 0 auto 38px;
+  }
+
+  .header-link-down img { width: 30px }
+}
