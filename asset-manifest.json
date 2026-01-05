@@ -1,0 +1,26 @@
+{
+  "files": {
+    "main.css": "/the-artistry/static/css/main.b548a832.css",
+    "main.js": "/the-artistry/static/js/main.274bf006.js",
+    "static/media/IMGP1256 1.png": "/the-artistry/static/media/IMGP1256 1.c7b0a414999ab2a1df5a.png",
+    "static/media/7qeh6tavC90.png": "/the-artistry/static/media/7qeh6tavC90.179695bb52eb505cc6bf.png",
+    "static/media/s5nOKZygs-I.png": "/the-artistry/static/media/s5nOKZygs-I.81e481f86dff087ffd3c.png",
+    "static/media/D5FVjtM-iFY.png": "/the-artistry/static/media/D5FVjtM-iFY.8fb99b80b6814e0d6361.png",
+    "static/media/cmpi2NpbEgk.png": "/the-artistry/static/media/cmpi2NpbEgk.98d2fc18c637a5c8b800.png",
+    "static/media/YYXbeZ-sZSo.png": "/the-artistry/static/media/YYXbeZ-sZSo.f02138f821f6821998d1.png",
+    "static/media/zbUAo5yPRFU.png": "/the-artistry/static/media/zbUAo5yPRFU.fa07880def71cea54982.png",
+    "static/media/logo.png": "/the-artistry/static/media/logo.c593f4aed61f1630799d.png",
+    "static/media/Vector-Vk.svg": "/the-artistry/static/media/Vector-Vk.fbc771ec36bab4deeae5f0bc591517f1.svg",
+    "static/media/Vector-Vk-Black.svg": "/the-artistry/static/media/Vector-Vk-Black.089072695fe86a62a7fe5d3a1f2caa35.svg",
+    "static/media/Vector-Insta-Black.svg": "/the-artistry/static/media/Vector-Insta-Black.25e2e83907869b8aa74802a553fb1eaf.svg",
+    "static/media/Vector-Insta.svg": "/the-artistry/static/media/Vector-Insta.94433609741f0a721f893ef554f3b482.svg",
+    "index.html": "/the-artistry/index.html",
+    "static/media/Rectangle 59.svg": "/the-artistry/static/media/Rectangle 59.95acd1ae3badb3705029.svg",
+    "main.b548a832.css.map": "/the-artistry/static/css/main.b548a832.css.map",
+    "main.274bf006.js.map": "/the-artistry/static/js/main.274bf006.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b548a832.css",
+    "static/js/main.274bf006.js"
+  ]
+}
